@@ -6,6 +6,10 @@
 
 > **Observe, inspect, and triage your sandbox API lifecycle - from initial request to async event.**
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Next.js](https://img.shields.io/badge/Next.js-14+-000?logo=next.js&logoColor=fff)](https://nextjs.org)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=fff)](https://www.typescriptlang.org)
+
 ## Fun things you can do
 
 - Watch an API call travel from click to database to async event - in real time
